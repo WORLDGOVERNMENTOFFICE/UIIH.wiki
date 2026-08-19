@@ -1,6 +1,6 @@
 Welcome to the UIIH wiki!<br>
 <br>****Universal International Investment Holdings
-<br>环球国际投资控股****
+<br>环球国际投资控股集团****
 <br>[www.uiih.com](https://www.uiih.com)
 
 <br>ceo@uiih.com
